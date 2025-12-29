@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Style all required fields */
+.hide-scrollbar {
+  overflow-y: scroll;
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari */
+}
+
+::-webkit-scrollbar {
+  width: 0px;   
+
+        /* width of scrollbar */
+}
+
+::-webkit-scrollbar-track {
+    /* track color */
+  border-radius: 10px;
+  background-color: #d2ece4;
+
+}
+
+::-webkit-scrollbar-thumb {
+  background:#01de9f;     /* scrollbar color */
+  border-radius: 10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #08613a;     /* hover color */
+}
+
+
+.border-l-b{
+    border-bottom-left-radius: 100px ;
+}
+
+ .border-r-t{
+    border-top-right-radius: 100px;
+ }
